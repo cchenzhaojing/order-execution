@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Market data (course-provided OHLC + AIAgent files — not redistributed)
+data/*/
+!data/*/.gitkeep
+data/**/*.csv
+
+# Generated outputs (reproducible from code + data)
+output/**/*
+!output/.gitkeep
+
+# OS
+.DS_Store
